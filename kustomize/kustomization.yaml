@@ -8,4 +8,4 @@ resources:
 images:
   - name: ai-registry
     newName: rg.fr-par.scw.cloud/djnd/ai-registry
-    newTag: '26ef0e94e962541c047023ea840264045903ea46'
+    newTag: '16f493b5e26c5137b9fb81058e34473b3bc11321'
