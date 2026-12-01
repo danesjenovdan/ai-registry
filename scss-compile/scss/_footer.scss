@@ -129,6 +129,23 @@ footer.page-footer {
           }
         }
 
+        .newsletter-disclaimer {
+          font-family: var(--font-mono);
+          font-size: 0.625rem;
+          line-height: 1.2;
+          font-weight: 300;
+
+          a {
+            font-weight: 500;
+            color: inherit;
+            text-decoration: underline;
+
+            &:hover {
+              text-decoration: none;
+            }
+          }
+        }
+
         button[type="submit"],
         .checkbox,
         input {

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-11 17:27+0100\n"
+"POT-Creation-Date: 2026-12-01 15:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -53,43 +53,43 @@ msgstr "Link"
 msgid "Datoteka"
 msgstr "File"
 
-#: home/models/registry_entry.py:37 home/views.py:165
+#: home/models/registry_entry.py:37 home/views.py:169
 msgid "Povezave"
 msgstr "Links"
 
-#: home/models/registry_entry.py:52 home/models/tags.py:22 home/views.py:155
+#: home/models/registry_entry.py:52 home/models/tags.py:22 home/views.py:159
 msgid "Institucija"
 msgstr "Institution"
 
-#: home/models/registry_entry.py:59 home/views.py:156
+#: home/models/registry_entry.py:59 home/views.py:160
 msgid "Cena"
 msgstr "Price"
 
-#: home/models/registry_entry.py:63 home/views.py:157
+#: home/models/registry_entry.py:63 home/views.py:161
 msgid "Komentarji o ceni"
 msgstr "Comments on price"
 
-#: home/models/registry_entry.py:69 home/views.py:158
+#: home/models/registry_entry.py:69 home/views.py:162
 msgid "Trajanje licence (če kupljeno)"
 msgstr "License duration (if purchased)"
 
-#: home/models/registry_entry.py:73 home/views.py:159
+#: home/models/registry_entry.py:73 home/views.py:163
 msgid "Komentarji o trajanju licence"
 msgstr "Comments on license duration"
 
-#: home/models/registry_entry.py:78 home/views.py:160
+#: home/models/registry_entry.py:78 home/views.py:164
 msgid "Analiza učinka na človekove pravice opravljena"
 msgstr "Human rights impact assessment conducted"
 
-#: home/models/registry_entry.py:82 home/views.py:161
+#: home/models/registry_entry.py:82 home/views.py:165
 msgid "Komentarji analize učinka na človekove pravice"
 msgstr "Comments on human rights impact assessment"
 
-#: home/models/registry_entry.py:86 home/views.py:162
+#: home/models/registry_entry.py:86 home/views.py:166
 msgid "Analiza učinka na osebne podatke opravljena"
 msgstr "Personal data impact assessment conducted"
 
-#: home/models/registry_entry.py:90 home/views.py:163
+#: home/models/registry_entry.py:90 home/views.py:167
 msgid "Komentarji analize učinka na osebne podatke"
 msgstr "Comments on personal data impact assessment"
 
@@ -141,15 +141,15 @@ msgstr ""
 msgid "Podatki institucij pri vnosih"
 msgstr ""
 
-#: home/models/registry_entry.py:140 home/views.py:146
+#: home/models/registry_entry.py:140 home/views.py:150
 msgid "Ime orodja"
 msgstr "Tool name"
 
-#: home/models/registry_entry.py:141 home/views.py:147
+#: home/models/registry_entry.py:141 home/views.py:151
 msgid "Namen orodja"
 msgstr "Tool purpose"
 
-#: home/models/registry_entry.py:144 home/views.py:148
+#: home/models/registry_entry.py:144 home/views.py:152
 msgid "Opis"
 msgstr "Description"
 
@@ -157,7 +157,7 @@ msgstr "Description"
 msgid "Kakšne odločitve se sprejemajo, kaj dela ta algoritem"
 msgstr "What decisions are made, what this algorithm does"
 
-#: home/models/registry_entry.py:150 home/models/tags.py:29 home/views.py:149
+#: home/models/registry_entry.py:150 home/models/tags.py:29 home/views.py:153
 msgid "Področja"
 msgstr "Areas"
 
@@ -166,7 +166,7 @@ msgid "Ločena s podpičjem"
 msgstr "Separated by semicolon"
 
 #: home/models/registry_entry.py:156 home/models/tags.py:17
-#: home/models/tags.py:41 home/views.py:150
+#: home/models/tags.py:41 home/views.py:154
 msgid "Oznake"
 msgstr "Tags"
 
@@ -174,7 +174,7 @@ msgstr "Tags"
 msgid "Ločene s podpičjem"
 msgstr "Separated by semicolon"
 
-#: home/models/registry_entry.py:162 home/views.py:151
+#: home/models/registry_entry.py:162 home/views.py:155
 msgid "Razvijalci"
 msgstr "Developers"
 
@@ -414,23 +414,26 @@ msgstr "Interested in what we do? Subscribe to our Newsletter!"
 msgid "VPIŠI SVOJ E-NASLOV"
 msgstr "ENTER YOUR EMAIL ADDRESS"
 
-#: home/templates/home/partials/footer.html:87
+#: home/templates/home/partials/footer.html:85
 msgid ""
 "\n"
-"                <span>\n"
-"                  Strinjam se, da mi Danes je nov dan po e-pošti pošilja\n"
-"                  Občasnik in druga obvestila.\n"
-"                </span>\n"
-"                "
+"              S klikom na »Naroči se« soglašate, da\n"
+"              <a href=\"https://danesjenovdan.si/\" target=\"_blank\"\n"
+"                >Danes je nov dan</a\n"
+"              >\n"
+"              vaš e-naslov uporablja za pošiljanje novičnika. Od prejemanja\n"
+"              se lahko kadarkoli odjavite s klikom na povezavo za odjavo v\n"
+"              prejetem sporočilu. Več informacij najdete v\n"
+"              <a\n"
+"                href=\"https://danesjenovdan.si/politika-zasebnosti-in-"
+"varstva-osebnih-podatkov/\"\n"
+"                target=\"_blank\"\n"
+"                >Politiki zasebnosti</a\n"
+"              >.\n"
+"              "
 msgstr ""
-"\n"
-"                <span>\n"
-"                  I agree that Danes je nov dan will send me the Newsletter\n"
-"                  and other notifications via email.\n"
-"                </span>\n"
-"                "
 
-#: home/templates/home/partials/footer.html:98
+#: home/templates/home/partials/footer.html:103
 msgid "NAROČI SE"
 msgstr "SUBSCRIBE"
 
@@ -545,14 +548,14 @@ msgid "Analiza učinka na človekove pravice opravljena:"
 msgstr "Human rights impact assessment conducted:"
 
 #: home/templates/home/partials/registry_entry.html:117
-#: home/templates/home/partials/registry_entry.html:138 home/views.py:226
-#: home/views.py:228
+#: home/templates/home/partials/registry_entry.html:138 home/views.py:230
+#: home/views.py:232
 msgid "Da"
 msgstr "Yes"
 
 #: home/templates/home/partials/registry_entry.html:118
-#: home/templates/home/partials/registry_entry.html:139 home/views.py:226
-#: home/views.py:228
+#: home/templates/home/partials/registry_entry.html:139 home/views.py:230
+#: home/views.py:232
 msgid "Ne"
 msgstr "No"
 
@@ -609,22 +612,22 @@ msgstr[1] ""
 msgid "RAZVRSTI PO:"
 msgstr "SORT BY:"
 
-#: home/views.py:13
+#: home/views.py:15
 msgid "obdobju rabe"
 msgstr "period of use"
 
-#: home/views.py:14
+#: home/views.py:16
 msgid "zadnjem vnosu"
 msgstr "latest entry"
 
-#: home/views.py:130
+#: home/views.py:134
 msgid "izvoz-register-ui"
 msgstr "export-ai-register"
 
-#: home/views.py:153
+#: home/views.py:157
 msgid "Obdobje rabe"
 msgstr "Period of use"
 
-#: home/views.py:167
+#: home/views.py:171
 msgid "Posodobljeno"
 msgstr "Updated"
